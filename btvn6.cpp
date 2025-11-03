@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main() {
+    int n, i, x, found = 0;
+    printf("Nhap so phan tu cua mang: ");
+    scanf("%d", &n);
+    int arr[n];
+    for (i = 0; i < n; i++) {
+        printf("Nhap phan tu thu %d: ", i + 1);
+        scanf("%d", &arr[i]);
+    }
+    printf("Nhap gia tri can tim x: ");
+    scanf("%d", &x);
+    for (i = 0; i < n; i++) {
+        if (arr[i] == x) {
+            printf("Gia tri %d xuat hien o vi tri thu %d.", x, i + 1);
+            found = 1;
+        }
+    }
+    if (found == 0)
+        printf("Gia tri %d khong ton tai trong mang.", x);
+    return 0;
+}
